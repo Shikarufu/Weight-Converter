@@ -17,6 +17,8 @@ function funReset() {
     input.placeholder = "Choose type of weight first";
     input.disabled = true;
     input.value = "";
+    warn.innerText="Message";
+    warn.classList.remove("error","success");
 }
 reset.addEventListener("click", funReset);
 
